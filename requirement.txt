@@ -1,0 +1,6 @@
+opencv:
+{
+use command bellow
+"pip install opencv-python"
+}
+
